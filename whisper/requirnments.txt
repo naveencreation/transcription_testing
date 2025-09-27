@@ -1,0 +1,3 @@
+torch
+ffmpeg-python
+pip install git+https://github.com/openai/whisper.git

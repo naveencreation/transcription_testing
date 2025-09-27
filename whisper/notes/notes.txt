@@ -1,0 +1,25 @@
+mp3-->wav
+pip install ffmpeg-python
+ffmpeg -i input.mp3 -ar 16000 -ac 1 audio/audio.wav
+pip install -r requirnments.txt
+
+
+whisper accuracy:
+3️⃣ Overall Accuracy
+
+If we quantify:
+
+Out of ~130 words, ~15–20 words are either wrong or misheard.
+
+Major meaning-altering errors: “waking” → “walking” and “cluttered desk” → “cultured desk affront”
+
+✅ Estimated accuracy: ~85% literal match, but semantic accuracy is lower (~70%) due to major mishearings.
+
+
+
+faster-whisper accuracy:
+3️⃣ Accuracy Assessment
+
+Literal word match: ~88% (slightly better than first transcript)
+
+Semantic accuracy: ~70% (major meaning-altering errors remain)
